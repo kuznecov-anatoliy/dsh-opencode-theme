@@ -1,0 +1,47 @@
+{
+  "name": "dsh-opencode-theme",
+  "version": "0.1.0",
+  "description": "An OpenCode-like calm dark theme for DeepSeek Harness: pure-gray near-black surfaces, one quiet accent, tighter radii and a two-family type stack.",
+  "type": "module",
+  "license": "MIT",
+  "author": "kuznecov-anatoliy",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kuznecov-anatoliy/dsh-opencode-theme.git"
+  },
+  "homepage": "https://github.com/kuznecov-anatoliy/dsh-opencode-theme#readme",
+  "bugs": {
+    "url": "https://github.com/kuznecov-anatoliy/dsh-opencode-theme/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "opencode",
+    "theme",
+    "dark-theme"
+  ],
+  "engines": {
+    "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}
