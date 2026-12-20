@@ -38,7 +38,7 @@ adding the spec to the profile's `package.json`:
 
 ```json
 "dependencies": {
-  "dsh-opencode-theme": "git+https://github.com/kuznecov-anatoliy/dsh-opencode-theme.git#v0.1.1"
+  "dsh-opencode-theme": "git+https://github.com/kuznecov-anatoliy/dsh-opencode-theme.git#v0.1.2"
 }
 ```
 

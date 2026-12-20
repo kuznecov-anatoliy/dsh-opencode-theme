@@ -249,7 +249,7 @@ html body[data-ds-dark-theme] [data-slot="settings.launcher"]:hover :is(span, bu
 }
 
 /* Subagent calls read as one quiet card instead of another 24px tool row. */
-html body[data-ds-dark-theme] [data-chat-flow-kind="tool-call"]:has([data-tool^="subagent"], [data-tool="agent_team"]) {
+html body[data-ds-dark-theme] [data-chat-flow-kind="tool-call"]:has([data-tool^="subagent"], [data-tool="task"], [data-tool="agent_team"]) {
   margin: 3px 0;
   padding: 2px 8px;
   border: 1px solid rgba(255, 255, 255, 0.1);
@@ -257,11 +257,11 @@ html body[data-ds-dark-theme] [data-chat-flow-kind="tool-call"]:has([data-tool^=
   background: #141414;
 }
 
-html body[data-ds-dark-theme] [data-chat-flow-kind="tool-call"]:has([data-tool^="subagent"], [data-tool="agent_team"]):hover {
+html body[data-ds-dark-theme] [data-chat-flow-kind="tool-call"]:has([data-tool^="subagent"], [data-tool="task"], [data-tool="agent_team"]):hover {
   border-color: rgba(255, 255, 255, 0.18);
 }
 
-html body[data-ds-dark-theme] [data-chat-flow-kind="tool-call"]:has([data-tool^="subagent"], [data-tool="agent_team"]) [class*="_title"] {
+html body[data-ds-dark-theme] [data-chat-flow-kind="tool-call"]:has([data-tool^="subagent"], [data-tool="task"], [data-tool="agent_team"]) [class*="_title"] {
   color: var(--dsw-alias-state-success-primary);
 }
 

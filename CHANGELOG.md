@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.2 - 2026-12-21
+
+- Style `task` tool calls as subagent cards too, not only `subagent*` and
+  `agent_team`: delegated agents now read as one quiet card in every form.
+
 ## 0.1.1 - 2026-12-19
 
 Documentation and metadata corrections; no runtime change.
